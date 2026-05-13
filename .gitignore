@@ -1,0 +1,29 @@
+# Built binaries — rebuild with _internals/build_exe.bat
+*.exe
+
+# PyInstaller build artifacts
+_internals/_build_tmp/
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Extraction outputs
+output.xlsx
+*_pending.jsonl
+
+# Claude harness runtime state
+.claude/scheduled_tasks.lock
+.claude/tasks/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
